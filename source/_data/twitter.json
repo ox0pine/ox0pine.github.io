@@ -1,7 +1,20 @@
 {
   "username": "ox0pine",
-  "updated": "2026-11-24T13:48:27.269Z",
+  "updated": "2026-11-30T13:48:36.871Z",
   "tweets": [
+    {
+      "id": "2127041462638633184",
+      "url": "https://x.com/ox0pine/status/2127041462638633184",
+      "text": "gemini又犯老毛病了 和gpt就是两个极端",
+      "createdAt": "2026-11-29T14:06:17.000Z",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYTE7vWa8AACzFO.jpg?name=orig",
+          "alt": ""
+        }
+      ]
+    },
     {
       "id": "2125037814526202226",
       "url": "https://x.com/ox0pine/status/2125037814526202226",
@@ -112,24 +125,6 @@
         {
           "type": "photo",
           "url": "https://pbs.twimg.com/media/HWIHz-maMAA3AoV.jpg?name=orig",
-          "alt": ""
-        }
-      ]
-    },
-    {
-      "id": "2117107704460353848",
-      "url": "https://x.com/ox0pine/status/2117107704460353848",
-      "text": "最近瘦了不少",
-      "createdAt": "2026-11-02T04:13:05.000Z",
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HWF6OlJbcAAVauX.jpg?name=orig",
-          "alt": ""
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HWF6OmxawAAU6cw.jpg?name=orig",
           "alt": ""
         }
       ]
