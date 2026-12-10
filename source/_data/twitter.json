@@ -1,7 +1,20 @@
 {
   "username": "ox0pine",
-  "updated": "2026-11-30T13:48:36.871Z",
+  "updated": "2026-12-10T18:21:45.166Z",
   "tweets": [
+    {
+      "id": "2131025148816117884",
+      "url": "https://x.com/ox0pine/status/2131025148816117884",
+      "text": "今天回家用 agy 优化了一下路由器，哎科技改变生活，回头优化一下电视试试。",
+      "createdAt": "2026-12-10T13:56:02.000Z",
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HZLr-fUWUAAt216.jpg?name=orig",
+          "alt": ""
+        }
+      ]
+    },
     {
       "id": "2127041462638633184",
       "url": "https://x.com/ox0pine/status/2127041462638633184",
